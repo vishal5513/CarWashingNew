@@ -1,0 +1,129 @@
+/* ===== PAGE ===== */
+.login-wrapper {
+  min-height: 100vh;
+  background: #f3f4f6; /* light grey */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+/* ===== CARD ===== */
+.login-card-split {
+  width: 950px;
+  background: white;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* ===== LEFT FORM ===== */
+.login-form {
+  flex: 1;
+  padding: 50px 45px;
+}
+
+.login-form h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.login-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 18px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  font-size: 14px;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: white;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+.forgot {
+  font-size: 13px;
+  color: #2563eb;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+.login-form button {
+  width: 100%;
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #1d4ed8;
+}
+
+/* ===== TEXT ===== */
+.error-msg {
+  color: #dc2626;
+  margin-top: 10px;
+}
+
+.register-text {
+  margin-top: 25px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.register-text span {
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ===== RIGHT IMAGE ===== */
+.login-image {
+  flex: 1;
+  background: linear-gradient(
+    rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-image img {
+  width: 98%;
+  height: 98%;
+  border-radius: 12px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .login-card-split {
+    flex-direction: column;
+    width: 95%;
+  }
+
+  .login-image {
+    padding: 60px;
+  }
+}

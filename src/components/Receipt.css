@@ -1,0 +1,76 @@
+/* ===== PAGE ===== */
+.receipt-wrapper {
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== CARD ===== */
+.receipt-card {
+  width: 460px;
+  background: white;
+  padding: 35px 30px;
+  border-radius: 22px;
+  box-shadow: 0 22px 50px rgba(0,0,0,0.15);
+}
+
+/* ===== HEADER ===== */
+.receipt-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.receipt-header h2 {
+  color: #16a34a;
+  margin-bottom: 6px;
+}
+
+.receipt-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* ===== ROWS ===== */
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed #e5e7eb;
+  font-size: 14px;
+}
+
+.receipt-row span:first-child {
+  color: #374151;
+  font-weight: 600;
+}
+
+.receipt-row span:last-child {
+  color: #111827;
+}
+
+/* ===== TOTAL ===== */
+.receipt-total {
+  margin-top: 22px;
+  padding: 16px;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    #1e3c72,
+    #2a5298
+  );
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 520px) {
+  .receipt-card {
+    width: 92%;
+    padding: 25px 20px;
+  }
+}

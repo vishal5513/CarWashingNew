@@ -1,0 +1,141 @@
+/* ===== PAGE WRAPPER ===== */
+.booking-container {
+  width: 480px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== TITLE ===== */
+.booking-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+/* ===== INPUTS ===== */
+.booking-container input,
+.booking-container select,
+.booking-container textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  background: #f9fafb;
+}
+
+.booking-container input:focus,
+.booking-container select:focus,
+.booking-container textarea:focus {
+  outline: none;
+  border-color: #1f4fd8;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(31, 79, 216, 0.15);
+}
+
+/* ===== SECTION HEADINGS ===== */
+.booking-container h4 {
+  margin-top: 18px;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+/* ===== TIME SLOT GRID ===== */
+.time-slot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.time-slot-card {
+  background: linear-gradient(145deg, #f9fafb, #ffffff);
+  border: 2px solid transparent;
+  border-radius: 16px;
+  padding: 18px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.time-slot-card:hover {
+  border-color: #1f4fd8;
+  background: #eef2ff;
+  transform: translateY(-2px);
+}
+
+.time-slot-card.selected {
+  border-color: #1f4fd8;
+  background: #e8edff;
+  box-shadow: 0 10px 22px rgba(31, 79, 216, 0.3);
+}
+
+.time-text {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f4fd8;
+}
+
+.slot-label {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* ===== RADIO OPTIONS ===== */
+.booking-container label {
+  display: block;
+  margin: 8px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== PRICE ===== */
+.booking-container h3 {
+  text-align: center;
+  margin: 20px 0;
+  color: #16a34a;
+  font-size: 20px;
+}
+
+/* ===== CONFIRM BUTTON ===== */
+.booking-container button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  background: linear-gradient(
+    135deg,
+    #1f4fd8,
+    #274caa
+  );
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.booking-container button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 25px rgba(31, 79, 216, 0.35);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 550px) {
+  .booking-container {
+    width: 92%;
+    padding: 25px 20px;
+  }
+
+  .time-slot-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

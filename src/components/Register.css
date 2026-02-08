@@ -1,0 +1,130 @@
+/* ===== PAGE ===== */
+.register-wrapper {
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== CARD ===== */
+.register-card {
+  width: 900px;
+  background: #ffffff;
+  display: flex;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== LEFT FORM ===== */
+.register-form {
+  flex: 1;
+  padding: 40px;
+}
+
+.register-form h2 {
+  margin-bottom: 5px;
+  color: #111827;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.register-form input,
+.register-form select {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  font-size: 14px;
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.register-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-form button:hover {
+  background: #1d4ed8;
+}
+
+.msg {
+  margin-top: 10px;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+/* ===== RIGHT IMAGE ===== */
+.register-image {
+  flex: 1;
+  background: #0b1c33;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.register-image h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.register-image p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+  }
+
+  .register-image {
+    height: 220px;
+    text-align: center;
+    align-items: center;
+  }
+}
+
+.login-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.login-text span {
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-text span:hover {
+  text-decoration: underline;
+}

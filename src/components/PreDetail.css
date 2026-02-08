@@ -1,0 +1,104 @@
+.predetail-wrapper {
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 50px 20px;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 35px;
+}
+
+.section-title {
+  margin: 40px 0 20px;
+  font-size: 26px;
+}
+
+/* ===== SERVICE CARDS ===== */
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: white;
+  width: 280px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.service-card h4 {
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.service-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.service-card li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.highlight {
+  border: 2px solid #2563eb;
+}
+
+/* ===== CLEANING TYPES ===== */
+.cleaning-types {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.clean-box {
+  background: white;
+  width: 240px;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.clean-box h4 {
+  margin-bottom: 5px;
+}
+
+.clean-box span {
+  display: block;
+  margin-top: 8px;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* ===== HOW WE WORK ===== */
+.how-we-work {
+  background: white;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.how-we-work p {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #374151;
+}

@@ -1,0 +1,29 @@
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #0b1c33;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links span,
+.nav-right span {
+  margin: 0 12px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  background: #c0392b;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}

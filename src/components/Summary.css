@@ -1,0 +1,93 @@
+/* ===== PAGE ===== */
+.summary-wrapper {
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== CARD ===== */
+.summary-card {
+  width: 460px;
+  background: white;
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* ===== TITLE ===== */
+.summary-card h2 {
+  text-align: center;
+  color: #1e3c72;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* ===== ROWS ===== */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed #e5e7eb;
+  font-size: 14px;
+}
+
+.summary-row span:first-child {
+  color: #374151;
+  font-weight: 600;
+}
+
+.summary-row span:last-child {
+  color: #111827;
+}
+
+/* ===== TOTAL ===== */
+.total-box {
+  margin: 22px 0;
+  padding: 14px;
+  text-align: center;
+  background: #ecfdf5;
+  color: #16a34a;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 12px;
+}
+
+/* ===== BUTTON ===== */
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(
+    135deg,
+    #1e3c72,
+    #2a5298
+  );
+  transition: 0.3s ease;
+}
+
+.pay-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 25px rgba(30, 60, 114, 0.35);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 520px) {
+  .summary-card {
+    width: 92%;
+    padding: 25px 20px;
+  }
+}

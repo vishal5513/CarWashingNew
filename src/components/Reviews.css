@@ -1,0 +1,120 @@
+/* ===== PAGE ===== */
+.reviews-wrapper {
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 40px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== TITLE ===== */
+.reviews-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1e3c72;
+}
+
+/* ===== ADD REVIEW ===== */
+.add-review-card {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  margin-bottom: 35px;
+}
+
+.add-review-card h3 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.rating-select label {
+  font-size: 14px;
+  color: #374151;
+}
+
+.add-review-card select,
+.add-review-card textarea {
+  width: 100%;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  font-size: 14px;
+}
+
+.add-review-card textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+.add-review-card select:focus,
+.add-review-card textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: white;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+.add-review-card button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-review-card button:hover {
+  opacity: 0.95;
+}
+
+/* ===== REVIEW LIST ===== */
+.review-list {
+  max-width: 800px;
+  margin: auto;
+  display: grid;
+  gap: 18px;
+}
+
+/* ===== REVIEW CARD ===== */
+.review-card {
+  background: white;
+  padding: 18px 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.review-header h4 {
+  margin: 0;
+  color: #1f4fd8;
+}
+
+.stars {
+  font-size: 14px;
+}
+
+.review-message {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ===== EMPTY ===== */
+.no-reviews {
+  text-align: center;
+  color: #6b7280;
+}
